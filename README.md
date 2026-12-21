@@ -41,6 +41,7 @@ Si pone todo el rato "Arrancando el lector de pantalla…", puede que tu antivir
 
 ### Actualizaciones
 
-Se actualiza sola al abrirla, tanto la app como los datos de cada parche. Nunca se reinicia en mitad de una partida.
+Se actualiza sola al abrirla, tanto la app como los datos de cada parche. Ábrela antes de jugar: si hay versión nueva, se cierra y se vuelve
+a abrir una vez. Con la partida en marcha espera a que acabe.
 
 Los datos salen de [deadlock-api.com](https://deadlock-api.com). Proyecto de aficionados, sin relación con Valve.
